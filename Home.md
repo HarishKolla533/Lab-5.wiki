@@ -28,9 +28,6 @@ The Registration page contains First name, last name, Phone number and Address f
 
 
 
-   ![](https://github.com/HarishKolla533/Lab-5/blob/master/Documentation/Screenshots/Registration%20page.png)
-
-
    ![](https://github.com/HarishKolla533/Lab-5/blob/master/Documentation/Screenshots/Image_Capture.PNG)
 
 
